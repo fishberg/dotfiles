@@ -2,6 +2,7 @@
 
 alias git_url="git remote get-url origin"
 alias git_link="$DOTFILES_ROOT/scripts/git_link.py"
+alias overleaf_clone="$DOTFILES_ROOT/scripts/overleaf_clone.py"
 alias git_open='xdg-open $(git_link)'
 alias git_info="git_url; git branch --show-current"
 
